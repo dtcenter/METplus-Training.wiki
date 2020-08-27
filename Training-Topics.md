@@ -1,3 +1,12 @@
+Recommend using the [OBS Studio](https://obsproject.com) recording software.
+
+METplus-Training Navigation:
+1. Installation and Setup
+2. Online Tutorial
+3. METplus Topics
+4. MET Topics
+5. METviewer Topics
+
 Augment online tutorial to have:
 Examples of new tools: Point2Grid, Grid-Diag, TC-Gen, TC-RMW, RMW-Analysis, MADIS2NC, LIDAR2NC, TC-Dland
 Examples of re-gridding, python embedding 

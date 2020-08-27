@@ -1,0 +1,28 @@
+Augment online tutorial to have:
+Examples of new tools: Point2Grid, Grid-Diag, TC-Gen, TC-RMW, RMW-Analysis, MADIS2NC, LIDAR2NC, TC-Dland
+Examples of re-gridding, python embedding 
+Expanded examples of PCP-Combine, Gen-Vx-Mask, Stat-Analysis, TC-Stat, METviewer, Plot-Data-Plane
+Record Presentations that would usually be given
+Record YouTube style videos on:
+Compiling
+Setting up METplus using Manage Externals
+Running METplus
+Python Embedding
+Reading netCDF files with MET
+How to ask for help
+Setting up a use-case
+Submitting a pull request
+Docker
+METplus wrappers
+Setup and Run Example wrapper
+On your machine
+On AWS?
+Here’s instructions for setting up the AMI used for the container-dtc-nwp tutorial: https://dtcenter.org/tutorial-version-3/introduction/aws-tips
+Also note that Grant set up an AMI for the SCM (Single Column Model) short course at AMS 2020 without using Docker containers.
+On Docker?
+Common METplus Variables (time looping, filename templates, logging, etc.) - break into categories?
+MET Tool Wrappers use cases (obtain data, run, etc.)
+Model Application use cases (obtain data, run, etc.)
+Using environment variables in METplus
+Common Mistakes/Issues (i.e. variable in wrong section)
+Set-up times when staff are online for screen-sharing

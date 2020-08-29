@@ -43,6 +43,10 @@ Set-up times when staff are online for screen-sharing
 ### Best Practices
 * To remove username and hostname from your prompt (for Linux):
  In your PS1 env var, remove any instances of:  \u@\h\
+
+now "bad actors" won't know your hostname or username
+
+* On my Mac, I cleaned up the window titles of the xterm tabs so they don't display username and hostname
  
 * Keep both your xterm window and browser in "show" mode, rather than showing/hiding them during your recording session.  You can position them to show up in the same 'canvas', in different portions of the screen.  I originally recorded with just the browser displayed, or the just the xterm window displayed and I forgot to toggle the xterm window when I was discussing some entries in the config file.  So you can hear me talking about the config file, but you don't know what I'm highlighting.  
  

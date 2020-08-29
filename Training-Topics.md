@@ -16,6 +16,8 @@ Record YouTube style videos on:
 Compiling
 Setting up METplus using Manage Externals
 Running METplus
+
+
 Python Embedding
 Reading netCDF files with MET
 How to ask for help
@@ -35,3 +37,11 @@ Model Application use cases (obtain data, run, etc.)
 Using environment variables in METplus
 Common Mistakes/Issues (i.e. variable in wrong section)
 Set-up times when staff are online for screen-sharing
+
+
+
+### Best Practices
+To remove username and hostname from your prompt (for Linux):
+ In your PS1 env var, remove any instances of:  \u@\h\
+
+

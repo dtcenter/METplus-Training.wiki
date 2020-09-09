@@ -44,6 +44,10 @@ Set-up times when staff are online for screen-sharing
 * To remove username and hostname from your prompt (for Linux):
  In your PS1 env var of .bashrc, remove any instances of:  \u@\h\
 
+Example command to remove username:
+
+    PS1='${debian_chroot:+($debian_chroot)}\w\$ '
+
 now "bad actors" won't know your hostname or username
 
 * On my Mac, I cleaned up the window titles of the xterm tabs so they don't display username and hostname

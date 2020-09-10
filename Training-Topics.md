@@ -33,6 +33,7 @@ Also note that Grant set up an AMI for the SCM (Single Column Model) short cours
 On Docker?
 Common METplus Variables (time looping, filename templates, logging, etc.) - break into categories?
 MET Tool Wrappers use cases (obtain data, run, etc.)
+
 Model Application use cases (obtain data, run, etc.)
 Using environment variables in METplus
 Common Mistakes/Issues (i.e. variable in wrong section)
@@ -54,3 +55,6 @@ now "bad actors" won't know your hostname or username
  
 * Keep both your xterm window and browser in "show" mode, rather than showing/hiding them during your recording session.  You can position them to show up in the same 'canvas', in different portions of the screen.  I originally recorded with just the browser displayed, or just the xterm window displayed and I forgot to toggle the xterm window when I was discussing some entries in the config file.  So you can hear me talking about the config file, but you don't know what I'm highlighting.  
  
+* Use the YouTube Editor to blur out portions of your video:
+
+https://www.youtube.com/watch?v=x7AlJDGJ6HQ

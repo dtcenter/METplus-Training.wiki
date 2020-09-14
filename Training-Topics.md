@@ -55,6 +55,12 @@ now "bad actors" won't know your hostname or username
  
 * Keep both your xterm window and browser in "show" mode, rather than showing/hiding them during your recording session.  You can position them to show up in the same 'canvas', in different portions of the screen.  I originally recorded with just the browser displayed, or just the xterm window displayed and I forgot to toggle the xterm window when I was discussing some entries in the config file.  So you can hear me talking about the config file, but you don't know what I'm highlighting.  
  
-* Use the YouTube Editor to blur out portions of your video:
-
-https://www.youtube.com/watch?v=x7AlJDGJ6HQ
+* Use the YouTube Editor to blur out portions of your video: https://www.youtube.com/watch?v=x7AlJDGJ6HQ
+It was difficult to find how to get to the place to blur since things have changed since this video was released.  The instructions below worked for me (Julie) on 20200914:
+1. Go into YouTube Studio
+2. Click on "Subtitles" in the left menu
+3. Click on the video you'd like to edit
+4. Click on "Editor" in the left menu
+5. Click on "Add Blur" in the main section toward the bottom
+6. Click on "Edit" next to "Custom Blurring"
+7. Follow the instructions in the video above to blur
